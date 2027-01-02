@@ -1,4 +1,4 @@
-# loopfour
+# Loopfour
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,182 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-loopfour is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.loopfour.com
+Loopfour (Loopfour Inc., Y Combinator W23) builds deterministic AI agents for finance workflows. Each Loopfour agent runs one finance process end to end, such as accounts receivable, month-end close and revenue recognition, across a company's ERP, CRM and bank, routing exceptions to the right owner and logging every step for an audit trail. Workflows can be built by customers or by the Loopfour team and connect to systems like NetSuite, Sage Intacct, QuickBooks, Xero, Salesforce, HubSpot and Stripe. Loopfour publishes developer documentation, an API reference and a Financial Workflow MCP server.
+
+**Areas:** Company · Finance · Accounting · AI Agents · Workflow Automation · ERP · Accounts Receivable · Revenue Recognition · MCP
+
+## Loopfour on APIs.io
+
+Everything profiled for Loopfour is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/loopfour/](https://apis.io/providers/loopfour/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Loopfour Financial Workflow MCP Server](https://apis.io/apis/loopfour/loopfour-mcp-server/) — Remote MCP server documented by Loopfour for using Loopfour workflows, runs, tables, files and dashboards from MCP clients such as Claude Code and Codex.
+- [Loopfour Agents API](https://apis.io/apis/loopfour/loopfour-agents-api/) — Create and manage AI agent configurations.
+- [Loopfour Blocks API](https://apis.io/apis/loopfour/loopfour-blocks-api/) — Discover actions, typed inputs, conditions and report choices.
+- [Loopfour Connections API](https://apis.io/apis/loopfour/loopfour-connections-api/) — Manage OAuth provider connections.
+- [Loopfour Runs API](https://apis.io/apis/loopfour/loopfour-runs-api/) — Inspect and retrieve workflow execution history.
+- [Loopfour Secrets API](https://apis.io/apis/loopfour/loopfour-secrets-api/) — Store and manage encrypted workflow secrets.
+- [Loopfour Tables API](https://apis.io/apis/loopfour/loopfour-tables-api/) — Read and write to persistent data tables.
+- [Loopfour Webhooks API](https://apis.io/apis/loopfour/loopfour-webhooks-api/) — Subscribe to outbound webhook events.
+- [Loopfour Workflows API](https://apis.io/apis/loopfour/loopfour-workflows-api/) — Build, activate, and manage workflow definitions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Loopfour Agentic Access](https://apis.io/agentic-access/loopfour/loopfour-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ApprovalRequest](https://apis.io/schemas/loopfour/loopfour-approval-request/)
+- [ApprovalRequestDetail](https://apis.io/schemas/loopfour/loopfour-approval-request-detail/)
+- [BlockMetadata](https://apis.io/schemas/loopfour/loopfour-block-metadata/)
+- [Run](https://apis.io/schemas/loopfour/loopfour-run/)
+- [Workflow](https://apis.io/schemas/loopfour/loopfour-workflow/)
+- [WorkflowRunAsyncResult](https://apis.io/schemas/loopfour/loopfour-workflow-run-async-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Loopfour Context](https://apis.io/jsonld/loopfour/loopfour-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Loopfour Openapi Overlay](https://apis.io/overlays/loopfour/loopfour-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Loopfour API Rules](https://apis.io/rules/loopfour/loopfour-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Loopfour Authentication](https://apis.io/security/loopfour/loopfour-authentication/)
+- [Loopfour Domain Security](https://apis.io/security/loopfour/loopfour-domain-security/)
+- [Loopfour Trust Center](https://apis.io/security/loopfour/loopfour-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Loopfour Scopes](https://apis.io/scopes/loopfour/loopfour-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Loopfour Plans Pricing](https://apis.io/plans/loopfour/loopfour-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Loopfour Rate Limits](https://apis.io/rate-limits/loopfour/loopfour-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://loopfour.ai)
+- [Documentation](https://loopfour.ai/docs)
+- [Getting started](https://loopfour.ai/docs/start/quick-start)
+- [API reference](https://loopfour.ai/docs/developers/api-reference)
+- [Pricing](https://loopfour.ai/pricing)
+- [Sign up](https://studio.loopfour.ai/signup)
+- [Support](https://loopfour.ai/contact)
+- [Changelog](https://loopfour.ai/changelog)
+- [Blog](https://loopfour.ai/blog)
+- [Security](https://loopfour.ai/security)
+- [Compliance](https://loopfour.ai/security)
+- [Trust centre](https://trust-portal.loopfour.ai/)
+- [Terms of service](https://loopfour.ai/terms-and-conditions)
+- [Privacy policy](https://loopfour.ai/privacy)
+- [GitHub](https://github.com/loopfour)
+
+## API Evangelist rating
+
+**Kin Score 72.2** — exemplar · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.0 |
+| Contract quality | 76.2 |
+| Contract governance | 35.6 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 71.5 |
+| Access clarity | 74.5 |
+
+**Agent readiness 50.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | full |
+
+**Regulatory alignment 40.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/loopfour/](https://apis.io/providers/loopfour/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Loopfour: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/loopfour/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
